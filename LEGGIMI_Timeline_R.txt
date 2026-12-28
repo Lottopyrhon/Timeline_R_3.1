@@ -1,0 +1,43 @@
+TIMELINE-R 1.0 — Python 3.10+
+================================
+Emulatore autonomo sperimentale, non ASU e non formula V.S. originale.
+Nessuna dipendenza pip. Il download automatico richiede Internet.
+
+USO (Windows / terminale):
+python timeline_r.py --data 18/06/2026 --ruota RO --dim 7
+python timeline_r.py --archivio "Estrazionales lotto.txt" --data 18/06/2026 --ruota RO --dim 7 --terna 11-63-64 --output roma.csv
+python timeline_r.py --data 18/06/2026 --ruota ROMA --dim 7 --popolazione completa --output roma_completa.csv
+python timeline_r.py --data 18/06/2026 --ruota RO --dim 7 --confronta riferimenti.csv
+python -m unittest -v test_timeline_r
+
+OUTPUT: CSV separato da punto e virgola, più JSON di metadati con SHA-256,
+data effettiva, popolazione, versi e limiti. Se si filtra con --terna,
+i ranghi sono comunque calcolati sull'intera popolazione selezionata.
+
+RIFERIMENTI: CSV UTF-8 con intestazione terna;VS_AUTORE, ad esempio:
+terna;VS_AUTORE
+11-63-64;2136
+11-64-88;3855
+
+DEFINIZIONI E LIMITI:
+- 860 = terne con almeno due numeri dell'ultima cinquina (ipotesi).
+- completa = tutte le 117480 terne, più lenta.
+- Dimensione 6: finestre 5,12,24,36,48,72 estrazioni attive.
+- Dimensione 7: 12,24,36,48,60,232 estrazioni attive.
+  Le finestre 7 sono un'implementazione candidata, non certificata ASU.
+- Spaziale: numero di estrazioni della finestra con almeno un numero della terna.
+- Temporale: numero complessivo di presenze nella finestra.
+- Peso: età della decima uscita recente di ciascun numero; età 1 = ultima estrazione.
+- Ranghi: posto minimo ai pari merito; per default S/T ascendenti e peso discendente.
+  Cambiare i versi con --versi; non sono stati stabiliti come originali.
+- ORDINE_STIMATO è la somma dei ranghi, non un V.S. numerico.
+- VS_AUTORE e VS_STIMATO restano vuoti: nessuna calibrazione esatta dimostrata.
+- Ripetizioni/eventi non implementati: non dichiarare l'emulazione completa.
+- Nessun criterio di vincita garantita; uso storico e di ricerca.
+
+VERSIONE 1.1 — INTERFACCIA GRAFICA
+Su Windows fare doppio clic su AVVIA_TIMELINE_R.bat.
+La dimensione 06 e selezionata all'apertura.
+Scegliere 06 oppure 07, indicare data e ruota, quindi AVVIA ELABORAZIONE.
+L'interfaccia richiede Tkinter (normalmente incluso con Python).
+Test della GUI: compilazione sintattica; apertura grafica non testata in ambiente headless.

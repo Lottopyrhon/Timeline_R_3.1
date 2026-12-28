@@ -1,0 +1,4 @@
+# Dipendenze del solo vs_autore.py recuperato; il motore timeline_r usa stdlib.
+numpy
+pandas
+gradio

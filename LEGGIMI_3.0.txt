@@ -1,0 +1,12 @@
+TIMELINE-R 3.0 — EMULATORE SPERIMENTALE
+Avvio Windows: doppio clic AVVIA_TIMELINE_R.bat (Python 3.10+ con Tkinter).
+Esempio: python timeline_r.py --archivio "Estrazionales lotto.txt" --data 22/12/2026 --ruota BA --dim 6 --output risultati.csv
+Ogni esecuzione produce CSV completo, CSV TOP10 e JSON metadati.
+DIM06: finestre 5,12,24,36,48,72 blocchi di 6 estrazioni attive; 432 estrazioni richieste.
+DIM07: motore precedente, finestre 12,24,36,48,60,232 estrazioni attive; non certificato ASU.
+Popolazione 860: almeno due numeri dell'ultima cinquina; ipotesi non certificata ASU.
+VS_AUTORE e VS_STIMATO restano vuoti nel motore. ORDINE_STIMATO non è V.S.
+I CSV originali sono conservati. I riferimenti sono in riferimenti/. Il codice originale del RAR è in versione_precedente/RAR_originale/.
+Test: python -m unittest -v test_timeline_r test_integrazione
+Benchmark reale DIM06: python dim06_verificata.py "Estrazionales lotto.txt"
+Nessun archivio estrazioni è incluso. GUI Windows e benchmark reali non eseguiti in questa sessione.
