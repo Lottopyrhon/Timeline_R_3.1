@@ -1,0 +1,21 @@
+{
+  "versione": "1.1",
+  "dimensione": 7,
+  "ruota": "BA",
+  "data": "2026-12-01",
+  "ultima_estrazione_usata": "2026-12-01",
+  "include_data": true,
+  "finestre": [
+    12,
+    24,
+    36,
+    48,
+    60,
+    232
+  ],
+  "popolazione": "860",
+  "corpi": 860,
+  "righe_output": 860,
+  "sha256_archivio": "e437ff0f288dea1c4d745b7df7e2dc6ff609f4ea61efca25e44ab1b35ee91cb2",
+  "nota": "Emulazione sperimentale; V.S. originale non recuperato"
+}

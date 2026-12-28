@@ -1,0 +1,21 @@
+test_860 (test_timeline_r.TestTimeline.test_860) ... ok
+test_matrice (test_timeline_r.TestTimeline.test_matrice) ... ok
+test_misure (test_timeline_r.TestTimeline.test_misure) ... ok
+test_ranghi (test_timeline_r.TestTimeline.test_ranghi) ... ok
+test_terna (test_timeline_r.TestTimeline.test_terna) ... ok
+test_dim07 (test_integrazione.Integration.test_dim07) ... ok
+test_direct_vs_bridge (test_integrazione.Integration.test_direct_vs_bridge) ... ok
+test_reference (test_integrazione.Integration.test_reference) ... ok
+test_top (test_integrazione.Integration.test_top) ... ok
+test_blocks (test_audit35.TestAudit.test_blocks) ... ok
+test_exact_score (test_audit35.TestAudit.test_exact_score) ... ok
+test_insufficient (test_audit35.TestAudit.test_insufficient) ... ok
+test_known_34 (test_audit35.TestAudit.test_known_34) ... ok
+test_no_future (test_audit35.TestAudit.test_no_future) ... ok
+test_past (test_audit35.TestAudit.test_past) ... ok
+test_equivalence (test_audit36.TestIndependent.test_equivalence) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 32.559s
+
+OK
