@@ -1,0 +1,18 @@
+{
+  "sha256_archivio": "e437ff0f288dea1c4d745b7df7e2dc6ff609f4ea61efca25e44ab1b35ee91cb2",
+  "riferimento": "2026-06-18",
+  "configurazioni": 2400,
+  "migliore": [
+    42,
+    -1,
+    10,
+    15,
+    1,
+    4
+  ],
+  "verifica_indipendente_coincidenze": 21600,
+  "verifica_indipendente_totale": 21600,
+  "dim06_esatti": 39,
+  "dim18_esatti": 9,
+  "avvertenza": "Ricerca explorativa su una sola ancora DIM07. Nessuna formula ASU promossa."
+}
